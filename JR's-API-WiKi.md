@@ -89,10 +89,10 @@ HTTP Status: `204 NO CONTENT`
 
 | Element/ Attribute           | Description                                   | POST       | Type   |Possible Values   |
 |----------------|-----------------------------------------------|----------------|--------|:--------|
-| name           | The name of the shop.                        |  Required          | String |    |
-| description    | The location of the shop               |  Optional         | String |    |
-| location          | The genre of the movie.                      |  Required          | String | <ul><li>`FIRST_FLOOR`</li><li>`SECOND_FLOOR`</li><li>`THIRD_FLOOR`</li><li>`FOURTH_FLOOR`</li></ul>   |
-| tags       | The list of tag `id`s to be tagged to a shop. <br /> Kindly enclosed with `[square brackets]`                    |  Optional          | Long |  `[1, 2, 3]`  |
+| name           | The `name` of the shop.                        |  Required          | String |    |
+| description    | The `description` of the shop               |  Optional         | String |    |
+| location          | The `location` of the shop.                      |  Required          | String | <ul><li>`FIRST_FLOOR`</li><li>`SECOND_FLOOR`</li><li>`THIRD_FLOOR`</li><li>`FOURTH_FLOOR`</li></ul>   |
+| tags       | The list of `tag` *id*'s to be tagged to a shop. <br /> Kindly enclosed with `[square brackets]`                    |  Optional          | Long |  `[1, 2, 3]`  |
 
 
 ###### Shop Response Body
