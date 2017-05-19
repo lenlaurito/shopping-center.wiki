@@ -164,7 +164,7 @@ HTTP Status: `204 NO CONTENT`
 ###### Tag Request Body
 ```json
 {
-  "name": "Bakeshop"
+  "name": "Thag Life"
 }
 ```
 ###### Permissible Fields
@@ -178,7 +178,7 @@ HTTP Status: `204 NO CONTENT`
 {
   "id": 1,
   "name": "Thag Life",
-  "shopId": [
+  "shops": [
       1
   ]
 }
