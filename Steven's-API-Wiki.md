@@ -101,6 +101,7 @@
 | max |1, 2, 3, 4, 5| Integer| Maximum number of elements per page on paginated request
 | tagId | 1, 2, 3, 4, 5| Long| Id of the Tag used to filter on request
 
+
 ***
 
 ### Tag
