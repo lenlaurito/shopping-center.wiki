@@ -199,9 +199,10 @@ HTTP Status: `204 NO CONTENT`
       "id": 3,
       "name": "Fast-food chain"
     },
-{
+    {
       "id": 4,
       "name": "Thag Life"
     }
- }
+  ]
+}
 ```
