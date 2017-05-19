@@ -81,7 +81,7 @@ HTTP Status: `204 NO CONTENT`
   "name": "Common Ground",
   "description": "A store for shoes",
   "location": "Third Floor",
-  "tags": [1, 2, 3]
+  "tagId": [1, 2, 3]
 }
 ```
 ###### Shop Response Body
@@ -94,11 +94,7 @@ HTTP Status: `204 NO CONTENT`
        "enumType": "com.synacy.shoppingcenter.Location",
        "name": "THIRD_FLOOR"
    },
-   "tagId": [
-        1,
-        2,
-        3
-   ]
+   "tagId": [1, 2, 3]
 }
 ```
 
