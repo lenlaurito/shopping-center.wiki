@@ -6,16 +6,16 @@
   - [Create Shop](#create-shop)
   - [Update Shop](#update-shop)
   - [Delete Shop](#delete-shop)
-  - [Movie Request Body](#shop-request-body)
-  - [Movie Response Body](#shop-response-body)
+  - [Shop Request Body](#shop-request-body)
+  - [Shop Response Body](#shop-response-body)
 - **[Tag](#tag)**
   - [Listing Tag](#listing-tags)
   - [View Tag](#view-Tag)
   - [Create Tag](#create-tag)
   - [Update Tag](#update-tag)
   - [Delete Tag](#delete-tag)
-  - [Cinema Request Body](#tag-request-body)
-  - [Cinema Response Body](#tag-response-body)
+  - [Tag Request Body](#tag-request-body)
+  - [Tag Response Body](#tag-response-body)
 
 ### Shop
 
