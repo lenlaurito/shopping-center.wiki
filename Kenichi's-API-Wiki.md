@@ -35,7 +35,15 @@ Body:
   "name": "Face Shop",
   "location": FIRST_FLOOR,
   "description": "Buy faces...",
-  "tags": [1,2,3,4,5] 
+  "tags": [
+    {
+      "id": 1,
+        "name": "Clothing",
+        "shops": [
+          "Clothes Shop"
+        ]
+    }
+  ]
 }
 ```
 | name                   | description                                                     |
@@ -65,7 +73,15 @@ Body:
   "name": "Face Shop",
   "location": FIRST_FLOOR,
   "description": "Buy faces...",
-  "tags": [1,2,3,4,5]  
+  "tags": [
+    {
+      "id": 1,
+        "name": "Clothing",
+        "shops": [
+          "Clothes Shop"
+        ]
+    }
+  ]  
 }
 ```
 | name                   | description                                                     |
@@ -88,7 +104,7 @@ Body:
   "name": "Face Shop",
   "location": FIRST_FLOOR,
   "description": "Buy faces...",
-  "tags": [1,2,3,4,5] 
+  "tagIds": [1,2,3,4,5] 
 }
 ```
 | name                   | description                                                   | required | type     |
@@ -108,7 +124,15 @@ Body:
   "name": "Face Shop",
   "location": FIRST_FLOOR,
   "description": "Buy faces...",
-  "tags": [1,2,3,4,5]  
+  "tags": [
+    {
+      "id": 1,
+        "name": "Clothing",
+        "shops": [
+          "Clothes Shop"
+        ]
+    }
+  ] 
 }
 ```
 | name                   | description                                                     |
@@ -131,7 +155,7 @@ Body:
   "name": "Clothes Shop",
   "location": SECOND_FLOOR,
   "description": "Buy clothes...",
-  "tags": [1,2,3,4,6] 
+  "tagIds": [1,2,3,4,6] 
 }
 ```
 | name                   | description                                                   | required | type     |
@@ -151,7 +175,15 @@ Body:
   "name": "Clothes Shop",
   "location": SECOND_FLOOR,
   "description": "Buy clothes...",
-  "tags": [1,2,3,4,6] 
+  "tags": [
+    {
+      "id": 1,
+        "name": "Clothing",
+        "shops": [
+          "Clothes Shop"
+        ]
+    }
+  ]
 }
 ```
 | name                   | description                                                     |
