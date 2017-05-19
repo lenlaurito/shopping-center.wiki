@@ -103,9 +103,18 @@ HTTP Status: `204 NO CONTENT`
   "description": "Bida ang pandesal.",
   "location": "FOURTH_FLOOR",
    "tags": [
-        1,
-        2,
-        3
+        {
+      "id": 1,
+      "name": "Bakery"
+    },
+    {
+      "id": 2,
+      "name": "Panederia"
+    },
+    {
+      "id": 3,
+      "name": "Fast-food chain"
+    }
    ]
 }
 ```
@@ -176,10 +185,23 @@ HTTP Status: `204 NO CONTENT`
 ###### Tag Response Body
 ```json
 {
-  "id": 1,
-  "name": "Thag Life",
-  "shops": [
-      1
-  ]
-}
+  "totalRecords": 4,
+  "tags": [
+    {
+      "id": 1,
+      "name": "Bakery"
+    },
+    {
+      "id": 2,
+      "name": "Panederia"
+    },
+    {
+      "id": 3,
+      "name": "Fast-food chain"
+    },
+{
+      "id": 4,
+      "name": "Thag Life"
+    }
+ }
 ```
