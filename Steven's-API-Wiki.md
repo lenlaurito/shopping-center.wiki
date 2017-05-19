@@ -22,7 +22,7 @@
 - #### View Shop
    - ##### Request = GET: `/shopping-center/api/v1/shop/{shopId}`
    - ##### Response = HTTP Status: `200 OK`
-   - ##### Response Body = [Cinema Response Body](#cinema-response-body)
+   - ##### Response Body = [Shop Response Body](#shop-response-body)
 - #### View All Shop
    - ##### Request = GET: `/shopping-center/api/v1/shop`
    - ##### Response = HTTP Status: `200 OK`
