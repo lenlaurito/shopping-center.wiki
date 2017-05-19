@@ -88,19 +88,11 @@ HTTP Status: `204 NO CONTENT`
 {
     "id": 1,
     "name": "jollibee",
-    "description": "bida ang saya",
+    "description": "test ",
     "tags": [
         {
           "id": 1,
           "name": "restaurant"
-        },
-        {
-          "id": 2,
-          "name": "cloth"
-        },
-        {
-          "id": 3,
-          "name": "grocery"
         }
       ],
     "locations": ["FIRST_FLOOR"]
@@ -145,7 +137,7 @@ Request Body: [Tag Request Body](#tag-request-body)
 #### Response
 HTTP Status: `201 CREATED`
 
-Response Body: [Cinema Response Body](#tag-response-body)
+Response Body: [Tag Response Body](#tag-response-body)
 
 #### Update Tag
 ##### Request
