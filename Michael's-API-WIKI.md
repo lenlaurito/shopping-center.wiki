@@ -10,7 +10,7 @@
   - [Shop Response Body](#shop-response-body)
 - **[Tag](#tag)**
   - [Listing Tag](#listing-tags)
-  - [View Tag](#view-Tag)
+  - [View Tag](#view-tag)
   - [Create Tag](#create-tag)
   - [Update Tag](#update-tag)
   - [Delete Tag](#delete-tag)
