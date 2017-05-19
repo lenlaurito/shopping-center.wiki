@@ -80,7 +80,7 @@ HTTP Status: `204 NO CONTENT`
     "name": "jollibee",
     "description": "bida ang saya",
     "tags": [1,2,3,4,5]
-    "location": ["FIRST_FLOOR]
+    "location": ["FIRST_FLOOR"]
 }
 ```
 ###### Shop Response Body
