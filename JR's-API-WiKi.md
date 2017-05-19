@@ -101,9 +101,7 @@ HTTP Status: `204 NO CONTENT`
   "id": 1,
   "name": "Jolly Bakeshop",
   "description": "Bida ang pandesal.",
-  "location": {
-       "FOURTH_FLOOR"
-   },
+  "location": "FOURTH_FLOOR",
    "tags": [
         1,
         2,
