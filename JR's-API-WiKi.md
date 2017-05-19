@@ -185,7 +185,7 @@ HTTP Status: `204 NO CONTENT`
 ###### Tag Response Body
 ```json
 {
-  "totalRecords": 4,
+  "totalTags": 4,
   "tags": [
     {
       "id": 1,
