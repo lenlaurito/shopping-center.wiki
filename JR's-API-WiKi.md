@@ -29,8 +29,8 @@ GET: `/api/v1/shop`
 | Filter |   Type   |Required   | Description |Possible Values   |
 |----------------|----------------|--------------|--------------|--------------|
 | tagId           | Long           | Optional   | Return only list of shop with the specific tag `tagId` |  |
-| offset         | Integer           | Optional   | Required with `max`, return list of movies starting with `offset` |
-| max            | Integer           | Optional   | Required with `offset`, return `max` list of movies  |
+| offset         | Integer           | Optional   | Return list of movies starting with `offset` |
+| max            | Integer           | Optional   | Return `max` list of movies  |
 
 
 ##### Response
