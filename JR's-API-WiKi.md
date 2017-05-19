@@ -20,6 +20,8 @@
 
 ### Shop
 
+<hr />
+
 #### View all Shops
 ##### Request
 GET: `/api/v1/shop`
