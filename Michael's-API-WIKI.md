@@ -9,13 +9,13 @@
   - [Movie Request Body](#shop-request-body)
   - [Movie Response Body](#shop-response-body)
 - **[Tag](#tag)**
-  - [Listing Tag](#list-all-Tag)
+  - [Listing Tag](#listing-tags)
   - [View Tag](#view-Tag)
-  - [Create Tag](#create-Tag)
-  - [Update Tag](#update-Tag)
-  - [Delete Tag](#delete-Tag)
-  - [Cinema Request Body](#cinema-request-body)
-  - [Cinema Response Body](#cinema-response-body)
+  - [Create Tag](#create-tag)
+  - [Update Tag](#update-tag)
+  - [Delete Tag](#delete-tag)
+  - [Cinema Request Body](#tag-request-body)
+  - [Cinema Response Body](#tag-response-body)
 
 ### Shop
 
@@ -103,7 +103,7 @@ HTTP Status: `204 NO CONTENT`
           "name": "grocery"
         }
       ],
-    "locations": ["FIRST_FLOOR]
+    "locations": ["FIRST_FLOOR"]
 }
 ```
 
@@ -118,7 +118,7 @@ HTTP Status: `204 NO CONTENT`
 
 ### Tag
 
-#### List all Tags
+#### Listing Tags
 ##### Request
 GET: `/api/v1/tag`
 
@@ -145,7 +145,7 @@ Request Body: [Tag Request Body](#tag-request-body)
 #### Response
 HTTP Status: `201 CREATED`
 
-Response Body: [Cinema Response Body](#cinema-response-body)
+Response Body: [Cinema Response Body](#tag-response-body)
 
 #### Update Tag
 ##### Request
