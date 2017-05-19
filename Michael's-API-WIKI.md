@@ -173,6 +173,6 @@ HTTP Status: `204 NO CONTENT`
 
 | name           | description                                   | required       | type   |
 |----------------|-----------------------------------------------|----------------|--------|
-| id             | The id of the cinema.                         | auto-generated | Long   |
-| name           | The name of the cinema.                       |  true          | String |
+| id             | The id of the tag.                            | auto-generated | Long   |
+| name           | The name of the tag.                          |  true          | String |
 
