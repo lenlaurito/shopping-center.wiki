@@ -110,7 +110,7 @@
    - ##### Request = GET: `/shopping-center/api/v1/tag/{tagId}`
    - ##### Response = HTTP Status: `200 OK`
    - ##### Response Body = [Tag Response Body](#tag-response-body)
-- #### View Tag Movie
+- #### View All Tag
    - ##### Request = GET: `/shopping-center/api/v1/tag`
    - ##### Response = HTTP Status: `200 OK`
    - ##### Response Body = [Tag Response Body](#tag-response-body)
