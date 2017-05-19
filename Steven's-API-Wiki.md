@@ -26,7 +26,7 @@
 - #### View All Shop
    - ##### Request = GET: `/shopping-center/api/v1/shop`
    - ##### Response = HTTP Status: `200 OK`
-   - ##### Response Body = [S Rhopesponse Body](#shop-response-body)
+   - ##### Response Body = [Shop Response Body](#shop-response-body)
    - ##### Parameters = [Shop Parameter List](#shop-parameter-list)
 - #### Create Shop
    - ##### Request = POST: `/shopping-center/api/v1/shop`
