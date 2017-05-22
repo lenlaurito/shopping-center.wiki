@@ -20,7 +20,7 @@
 * #### Request
 GET: `/api/v1/shops`
 
-Params: offset, max
+Params: offset, max, tag
 
 Body:
 -none-
@@ -33,10 +33,11 @@ Body:
 {
   "id": 1,
   "name": "Face Shop",
-  "location": 1,
+  "location": "FIRST_FLOOR",
   "description": "Buy faces...",
   "tags": [
-    "cosmetics"
+    "cosmetics",
+    "retail"
   ]
 }
 ```
@@ -65,17 +66,12 @@ Body:
 {
   "id": 1,
   "name": "Face Shop",
-  "location": FIRST_FLOOR,
+  "location": "FIRST_FLOOR",
   "description": "Buy faces...",
   "tags": [
-    {
-      "id": 1,
-        "name": "Clothing",
-        "shops": [
-          "Clothes Shop"
-        ]
-    }
-  ]  
+    "cosmetics",
+    "retail"
+  ]
 }
 ```
 | name                   | description                                                     |
@@ -98,7 +94,7 @@ Body:
   "name": "Face Shop",
   "location": FIRST_FLOOR,
   "description": "Buy faces...",
-  "tagIds": [1,2,3,4,5] 
+  "tags": ["cosmetics", "retail"] 
 }
 ```
 | name                   | description                                                   | required | type     |
@@ -116,17 +112,12 @@ Body:
 {
   "id": 1,
   "name": "Face Shop",
-  "location": FIRST_FLOOR,
+  "location": "FIRST_FLOOR",
   "description": "Buy faces...",
   "tags": [
-    {
-      "id": 1,
-        "name": "Clothing",
-        "shops": [
-          "Clothes Shop"
-        ]
-    }
-  ] 
+    "cosmetics",
+    "retail"
+  ]
 }
 ```
 | name                   | description                                                     |
@@ -149,7 +140,7 @@ Body:
   "name": "Clothes Shop",
   "location": SECOND_FLOOR,
   "description": "Buy clothes...",
-  "tagIds": [1,2,3,4,6] 
+  "tags": ["clothing", "retail"] 
 }
 ```
 | name                   | description                                                   | required | type     |
@@ -167,16 +158,11 @@ Body:
 {
   "id": 1,
   "name": "Clothes Shop",
-  "location": SECOND_FLOOR,
+  "location": "SECOND_FLOOR",
   "description": "Buy clothes...",
   "tags": [
-    {
-      "id": 1,
-        "name": "Clothing",
-        "shops": [
-          "Clothes Shop"
-        ]
-    }
+    "cosmetics",
+    "retail"
   ]
 }
 ```
@@ -223,7 +209,7 @@ Body:
 ```json
 {
   "id": 1,
-  "name": "Cosmetics",
+  "name": "cosmetics",
   "shops": ["The Face Shop"]
  }
 ```
@@ -249,7 +235,7 @@ Body:
 ```json
 {
   "id": 1,
-  "name": "Cosmetics",
+  "name": "cosmetics",
   "shops": ["The Face Shop"]
 }
 ```
@@ -268,12 +254,12 @@ Params:
 Body:
 ```json
 {
-  "name": "Cosmetics" 
+  "name": "cosmetics" 
 }
 ```
 | name                   | description                                                 | required | type       |
 |------------------------|-------------------------------------------------------------|----------|------------|
-| name                   | The name of the tag.                                        | true     | String     |
+| name                   | The name of the tag.(lowercase)                             | true     | String     |
 
 * #### Response
 HTTP Status: `201 CREATED`
@@ -282,7 +268,7 @@ Body:
 ```json
 {
   "id": 1,
-  "name": "Cosmetics",
+  "name": "cosmetics",
   "shops": ["The Face Shop"] 
 }
 ```
@@ -301,12 +287,12 @@ Params:
 Body:
 ```json
 {
-  "name": "Clothing"
+  "name": "clothing"
 }
 ```
 | name                   | description                                                 | required | type       |
 |------------------------|-------------------------------------------------------------|----------|------------|
-| name                   | The name of the tag.                                        | true     | String     |
+| name                   | The name of the tag.(lowercase)                             | true     | String     |
 
 * #### Response
 HTTP Status: `200 OK`
@@ -315,7 +301,7 @@ Body:
 ```json
 {
   "id": 1,
-  "name": "Clothing",
+  "name": "clothing",
   "shops": ["The Face Shop"] 
 }
 ```
