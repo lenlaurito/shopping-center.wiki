@@ -334,9 +334,14 @@ Body:
 
 
 ### Location
-values: FIRST_FLOOR
+values: 
+        
+        FIRST_FLOOR
+
         SECOND_FLOOR
+
         THIRD_FLOOR
+
         FOURTH_FLOOR
 
 
