@@ -33,16 +33,10 @@ Body:
 {
   "id": 1,
   "name": "Face Shop",
-  "location": FIRST_FLOOR,
+  "location": 1,
   "description": "Buy faces...",
   "tags": [
-    {
-      "id": 1,
-        "name": "Clothing",
-        "shops": [
-          "Clothes Shop"
-        ]
-    }
+    "cosmetics"
   ]
 }
 ```
@@ -52,7 +46,7 @@ Body:
 | name                   | The name of the shop.                                           |
 | location               | The floor the shop is located in.(enum)                         |
 | description            | The description of the shop.                                    |
-| tags                   | The tags associated to the shop.                                |   
+| tags                   | The tags associated with the shop.                              |   
 
 ### Fetch Shop
 * #### Request
@@ -90,7 +84,7 @@ Body:
 | name                   | The name of the shop.                                           |
 | location               | The floor the shop is located in.(enum)                         |
 | description            | The description of the shop.                                    |
-| tags                   | The tags associated to the shop.                                | 
+| tags                   | The tags associated with the shop.                              | 
 
 ### Create Shop
 * #### Request
@@ -112,7 +106,7 @@ Body:
 | name                   | The name of the shop.                                         | true     | String   |
 | location               | The floor the shop is located in.(enum)                       | true     | Location |
 | description            | The description of the shop.                                  | false    | String   |
-| tags                   | The tags associated to the shop.                              | false    | Tag      |
+| tags                   | The tags associated with the shop.                            | false    | Tag      |
 
 * #### Response
 HTTP Status: `201 CREATED`
@@ -141,7 +135,7 @@ Body:
 | name                   | The name of the shop.                                           |
 | location               | The floor the shop is located in.(enum)                         |
 | description            | The description of the shop.                                    |
-| tags                   | The tags associated to the shop.                                | 
+| tags                   | The tags associated with the shop.                              | 
 
 ### Update Shop
 * #### Request
@@ -163,7 +157,7 @@ Body:
 | name                   | The name of the shop.                                         | true     | String   |
 | location               | The floor the shop is located in.(enum)                       | true     | Location |
 | description            | The description of the shop.                                  | false    | String   |
-| tags                   | The tags associated to the shop.                              | false    | Tag      |
+| tags                   | The tags associated with the shop.                            | false    | Tag      |
 
 * #### Response
 HTTP Status: `200 OK`
@@ -192,7 +186,7 @@ Body:
 | name                   | The name of the shop.                                           |
 | location               | The floor the shop is located in.(enum)                         |
 | description            | The description of the shop.                                    |
-| tags                   | The tags associated to the shop.                                |  
+| tags                   | The tags associated with the shop.                              |  
 
 ### Delete Shop
 * #### Request
