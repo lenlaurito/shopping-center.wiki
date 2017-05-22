@@ -90,11 +90,8 @@ HTTP Status: `204 NO CONTENT`
   "id": 1,
   "name": "Common Ground",
   "description": "A store for shoes",
-  "location": {
-       "enumType": "com.synacy.shoppingcenter.Location",
-       "name": "THIRD_FLOOR"
-   },
-   "tagId": [1, 2, 3]
+  "location": "Third Floor",
+  "tagId": [1, 2, 3]
 }
 ```
 
