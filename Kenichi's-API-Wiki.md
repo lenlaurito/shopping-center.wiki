@@ -13,6 +13,8 @@
    - [Create Tag](#create-tag)
    - [Update Tag](#update-tag)
    - [Delete Tag](#delete-tag)
+ - **[Enum Values](#enum)**
+   - [Location](#location)
 
 # Shop 
 
@@ -325,6 +327,20 @@ HTTP Status: `204 NO CONTENT`
 
 Body: 
 -none-
+
+***
+
+# Enum values
+
+
+### Location
+values: FIRST_FLOOR
+        SECOND_FLOOR
+        THIRD_FLOOR
+        FOURTH_FLOOR
+
+
+
 
 
 
