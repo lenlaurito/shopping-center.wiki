@@ -78,7 +78,7 @@ HTTP Status: `204 NO CONTENT`
 ```json
 {
     "name": "jollibee",
-    "location": "FIRST_FLOOR"
+    "location": "FIRST_FLOOR",
     "description": "bida ang saya",
     "tags": [1,2,3,4,5],
 }
@@ -88,7 +88,7 @@ HTTP Status: `204 NO CONTENT`
 {
     "id": 1,
     "name": "jollibee",
-    "location": "FIRST_FLOOR"
+    "location": "FIRST_FLOOR",
     "description": "test ",
     "tags": [1],
 }
