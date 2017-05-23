@@ -78,9 +78,9 @@ HTTP Status: `204 NO CONTENT`
 ```json
 {
     "name": "jollibee",
+    "location": "FIRST_FLOOR"
     "description": "bida ang saya",
     "tags": [1,2,3,4,5],
-    "locations": ["FIRST_FLOOR"]
 }
 ```
 ###### Shop Response Body
@@ -88,19 +88,19 @@ HTTP Status: `204 NO CONTENT`
 {
     "id": 1,
     "name": "jollibee",
+    "location": "FIRST_FLOOR"
     "description": "test ",
     "tags": [1],
-    "locations": ["FIRST_FLOOR"]
 }
 ```
 
-| name           | description                                   | required       | type   |
-|----------------|-----------------------------------------------|----------------|--------|
-| id             | The id of the shop.                           | auto-generated | Long   |
-| name           | The name of the shop.                         |  true          | String |
-| description    | The description of the shop.                  |  false         | String |
-| tags           | The duration of the shop.                     |  false         | List   |
-| locations      | The description of the shop.                  |  false         | List   |
+| name           | description                                   | required       | type    |
+|----------------|-----------------------------------------------|----------------|-------- |
+| id             | The id of the shop.                           | auto-generated | Long    |
+| name           | The name of the shop.                         |  true          | String  |
+| location       | The location of the shop.                     |  true          | Location|
+| description    | The description of the shop.                  |  false         | String  |
+| tags           | The duration of the shop.                     |  false         | List    |
 
 
 ### Tag
