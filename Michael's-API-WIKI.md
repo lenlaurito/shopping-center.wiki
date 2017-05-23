@@ -89,12 +89,7 @@ HTTP Status: `204 NO CONTENT`
     "id": 1,
     "name": "jollibee",
     "description": "test ",
-    "tags": [
-        {
-          "id": 1,
-          "name": "restaurant"
-        }
-      ],
+    "tags": [1],
     "locations": ["FIRST_FLOOR"]
 }
 ```
