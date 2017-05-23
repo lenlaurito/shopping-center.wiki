@@ -28,7 +28,7 @@ GET: `/api/v1/shop`
 |----------------|--------------|
 | offset         | (Optional)   |
 | max            | (Optional)   |
-| tagName        | (Optional)   |
+| tagId          | (Optional)   |
 
 
 ##### Response
